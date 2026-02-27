@@ -1,0 +1,10 @@
+export { default as HomePage } from './HomePage';
+export { default as BettingPage } from './BettingPage';
+export { default as LeaderboardPage } from './LeaderboardPage';
+export { default as WalletPage } from './WalletPage';
+export { default as AdminPage } from './AdminPage';
+export { default as HowItWorksPage } from './HowItWorksPage';
+export { default as ResultsPage } from './ResultsPage';
+export { default as LoginPage } from './LoginPage';
+export { default as RegisterPage } from './RegisterPage';
+export { default as NotFoundPage } from './NotFoundPage';

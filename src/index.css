@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  /* F1 Brand Colors */
+  --color-f1-red: #e8002d;
+  --color-f1-red-dark: #b30024;
+  --color-f1-red-light: #ff1744;
+  --color-f1-dark: #0a0a0a;
+  --color-f1-gray-dark: #1a1a1a;
+  --color-f1-gray: #2a2a2a;
+  --color-f1-gray-light: #3a3a3a;
+  
+  /* Font Family */
+  --font-family-barlow: "Barlow Condensed", sans-serif;
+  
+  /* Breakpoints (mobile-first) */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    background-color: var(--color-f1-dark);
+    color: white;
+    font-family: var(--font-family-barlow);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  
+  /* Ensure minimum touch target size of 44px */
+  button,
+  a,
+  input[type="button"],
+  input[type="submit"],
+  input[type="reset"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+@layer utilities {
+  /* Custom gradient backgrounds */
+  .bg-f1-gradient {
+    background: linear-gradient(135deg, var(--color-f1-red) 0%, var(--color-f1-red-dark) 100%);
+  }
+  
+  .bg-f1-gradient-subtle {
+    background: linear-gradient(135deg, var(--color-f1-gray-dark) 0%, var(--color-f1-dark) 100%);
+  }
+  
+  /* Text gradients */
+  .text-f1-gradient {
+    background: linear-gradient(135deg, var(--color-f1-red) 0%, var(--color-f1-red-light) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  /* Smooth transitions */
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  /* Touch-friendly spacing */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
